@@ -1,11 +1,11 @@
-# Joshiven China Sourcing
+# Joshiven China Sourcing — Final Website
 
-**From China to Your Doorstep**
+From China to Your Doorstep.
 
-Website for Joshiven China Sourcing — product sourcing and shipping coordination from China for individuals and businesses worldwide.
-
-## Contact
-- China: +86 18811255278
+Contacts:
+- China / WhatsApp: +86 18811255278
 - Uganda: +256 758816429
 - Email: joshivenchinasourcing@gmail.com
-- Instagram/TikTok: joshiven china sourcing
+- Instagram: Joshiven China Sourcing
+- TikTok: Joshiven China Sourcing
+- Facebook: Joshiven China Sourcing
